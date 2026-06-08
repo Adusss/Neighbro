@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 75 75">
+  <defs>
+    <linearGradient id="b" x1="4" x2="71" y1="4" y2="71" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff008e"/>
+      <stop offset="33%" stop-color="#ff000e"/>
+      <stop offset="66.6%" stop-color="#f100ff"/>
+      <stop offset="100%" stop-color="#ff008e"/>
+    </linearGradient>
+    <filter id="a" width="75" height="75" x="0" y="0" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_671_299"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_671_299" result="shape"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feComposite in2="hardAlpha" k2="-1" k3="1" operator="arithmetic"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+      <feBlend in2="shape" result="effect2_innerShadow_671_299"/>
+    </filter>
+  </defs>
+  <g filter="url(#a)">
+    <rect width="67" height="67" x="4" y="4" fill="url(#b)" opacity=".8" rx="33.5"/>
+    <rect width="63" height="63" x="6" y="6" stroke="#fff" stroke-opacity=".3" stroke-width="4" rx="31.5"/>
+  </g>
+  <path fill="#fff" fill-opacity=".9" d="M33.545 33.586v-8.974q0-1.884 1.04-3.06 1.04-1.207 2.974-1.207 1.932 0 2.972 1.206 1.071 1.177 1.071 3.06v8.975h8.949q1.961 0 3.091 1.06 1.16 1.029 1.16 2.913 0 1.912-1.16 2.972-1.13 1.059-3.091 1.059h-8.949v8.945q0 1.913-1.07 3.09t-2.973 1.177q-1.904 0-2.973-1.177-1.041-1.177-1.041-3.09V41.59h-8.949q-1.902 0-3.092-1.148-1.16-1.177-1.159-2.883 0-1.883 1.13-2.913 1.16-1.06 3.121-1.06z"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 38 41">
+  <defs>
+    <linearGradient id="b" x1="0" x2="38" y1="0" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff008e"/>
+      <stop offset="33%" stop-color="#ff000e"/>
+      <stop offset="66.6%" stop-color="#f100ff"/>
+      <stop offset="100%" stop-color="#ff008e"/>
+    </linearGradient>
+    <clipPath id="c">
+      <path d="M31.51 29.025 20.773 4.947c-.86-1.93-3.434-1.93-4.295 0L5.741 29.025c-.973 2.18 1.188 4.444 3.211 3.363l8.61-4.597a2.24 2.24 0 0 1 2.127 0l8.61 4.597c2.024 1.08 4.184-1.182 3.211-3.363" shape-rendering="crispEdges"/>
+    </clipPath>
+    <filter id="a" width="37.252" height="40.168" x="0" y="0" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_87_1048"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_87_1048" result="shape"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feComposite in2="hardAlpha" k2="-1" k3="1" operator="arithmetic"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.3 0"/>
+      <feBlend in2="shape" result="effect2_innerShadow_87_1048"/>
+    </filter>
+  </defs>
+  <g filter="url(#a)">
+    <path fill="url(#b)" d="M0 0h38v41H0z" clip-path="url(#c)" opacity=".8"/>
+    <path stroke="#fff" stroke-opacity=".9" stroke-width="3" d="M31.51 29.025 20.773 4.947c-.86-1.93-3.434-1.93-4.295 0L5.741 29.025c-.973 2.18 1.188 4.444 3.211 3.363l8.61-4.597a2.24 2.24 0 0 1 2.127 0l8.61 4.597c2.024 1.08 4.184-1.182 3.211-3.363Z" shape-rendering="crispEdges"/>
+  </g>
+</svg>
